@@ -1,0 +1,155 @@
+#include <iostream>
+#include "robot.hpp"
+#include "robot_array.hpp"
+
+using namespace std;
+
+int main() {
+
+    int choice;
+
+    do {
+        cout << "\-------------------------------------------\n";
+        cout << "\n     CAMPUS ROBOT MANAGEMENT SYSTEM       \n";
+        cout << "\-------------------------------------------\n";
+        cout << "1. Add Robot\n";
+        cout << "2. Find Nearest Robot\n";
+        cout << "3. Find Farthest Robot\n";
+        cout << "4. Count Robots By Quadrant\n";
+        cout << "5. Search Robot By Coordinates\n";
+        cout << "6. Move Robot\n";
+        cout << "7. Display All Robots\n";
+        cout << "8. Display Robot Count\n";
+        cout << "9. Exit\n";
+
+        cout << "\nEnter your choice: ";
+        cin >> choice;
+
+        switch (choice) {
+
+            case 1: {
+                int id, x, y;
+                string name;
+
+                cout << "Enter Robot ID: ";
+                cin >> id;
+
+                cout << "Enter Robot Name: ";
+                cin >> name;
+
+                cout << "Enter X coordinate: ";
+                cin >> x;
+
+                cout << "Enter Y coordinate: ";
+                cin >> y;
+
+                addRobot(name, id, x, y);
+                break;
+            }
+
+            case 2: {
+                Robot* r = findNearestRobot();
+
+                if (r != nullptr) {
+                    cout << "\nNearest Robot:\n";
+                    r->display();
+                }
+                else {
+                    cout << "No robots available!\n";
+                }
+
+                break;
+            }
+
+            case 3: {
+                Robot* r = findFarthestRobot();
+
+                if (r != nullptr) {
+                    cout << "\nFarthest Robot:\n";
+                    r->display();
+                }
+                else {
+                    cout << "No robots available!\n";
+                }
+
+                break;
+            }
+
+            case 4: {
+                int q;
+
+                cout << "Enter Quadrant (1-4): ";
+                cin >> q;
+
+                if (q >= 1 && q <= 4) {
+                    countRobotsByQuadrant(
+                        static_cast<Quadrant>(q - 1)
+                    );
+                }
+                else {
+                    cout << "Invalid quadrant!\n";
+                }
+
+                break;
+            }
+
+            case 5: {
+                int x, y;
+
+                cout << "Enter X coordinate: ";
+                cin >> x;
+
+                cout << "Enter Y coordinate: ";
+                cin >> y;
+
+                searchRobotByCoordinates(x, y);
+                break;
+            }
+
+            case 6: {
+                int id, dx, dy;
+
+                cout << "Enter Robot ID: ";
+                cin >> id;
+
+                cout << "Enter dx: ";
+                cin >> dx;
+
+                cout << "Enter dy: ";
+                cin >> dy;
+
+                moveRobot(id, dx, dy);
+                break;
+            }
+
+            case 7:
+                displayAllRobots();
+                break;
+
+            case 8:
+                cout << "Active Robots: " << count << endl;
+
+                cout << "Total Robot Objects Created: "
+                     << Robot::getRobotCount() << endl;
+                break;
+
+            case 9:
+                cout << "Exiting program...\n";
+
+                // Free dynamically allocated memory
+                for (int i = 0; i < count; i++) {
+                    delete robotArray[i];
+                    robotArray[i] = nullptr;
+                }
+
+                count = 0;
+                break;
+
+            default:
+                cout << "Invalid choice!\n";
+        }
+
+    } while (choice != 9);
+
+    return 0;
+}

@@ -1,0 +1,10 @@
+﻿--- 01_inc_dec_unary_minus.cpp ---
+Start: 5
+++c:   6
+c++:   6 (now 6)
+--c:   6
+c--:   6 (now 6)
+-c:    -5
+
+--- 02_stream_extraction.cpp ---
+Distance read = 120 m

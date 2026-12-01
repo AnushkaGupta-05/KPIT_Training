@@ -1,0 +1,9 @@
+﻿--- 01_exceptions (BankErrors.cpp, main.cpp) ---
+Balance after 200 withdraw = 300
+Caught exception: Insufficient balance for withdrawal
+
+--- 02_casting (CastingDemo.cpp, main.cpp) ---
+static_cast division = 2.5
+Hello from DerivedA
+p2 as DerivedA = nullptr
+Legacy text: KPIT

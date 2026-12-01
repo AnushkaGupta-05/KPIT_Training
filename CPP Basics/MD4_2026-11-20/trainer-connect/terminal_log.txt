@@ -1,0 +1,28 @@
+﻿--- 01_composition.cpp ---
+Engine created
+Car created
+Engine running
+Car destroyed
+Engine destroyed
+
+--- 02_aggregation.cpp ---
+Driver Rahul created
+Taxi driver: Rahul
+Driver still exists: Rahul
+Driver Rahul destroyed
+
+--- 03_gdb_simple_bug.cpp ---
+Sum = 100
+
+--- 03_gdb_simple_bug.cpp (GDB Output) ---
+Breakpoint 1 at 0x401466: file 03_gdb_simple_bug.cpp, line 5.
+[New Thread 22184.0x4004]
+[New Thread 22184.0x4a9c]
+[New Thread 22184.0x179c]
+[New Thread 22184.0xabc]
+
+Breakpoint 1, sumArray (arr=0x61ff00, n=4) at 03_gdb_simple_bug.cpp:5
+5	    int sum = 0;
+$1 = 4
+Sum = 100
+[Inferior 1 (process 22184) exited normally]

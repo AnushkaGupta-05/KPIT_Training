@@ -1,0 +1,5 @@
+﻿--- 02_dynamic_array_practice.cpp ---
+Dynamic array: 10 20 30 40
+
+--- 01_student_multifile (main.cpp, Student.cpp) ---
+Student: Rohan, Marks: 92

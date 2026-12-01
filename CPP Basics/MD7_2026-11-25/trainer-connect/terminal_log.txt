@@ -1,0 +1,12 @@
+﻿--- 01_inheritance_types (main.cpp, Vehicles.cpp) ---
+-- Multilevel Inheritance --
+Brand: Tata
+Seats: 5
+Battery: 45 kWh
+-- Multiple Inheritance --
+Camera capturing frame
+Radar scanning distance
+
+--- 02_polymorphism_vtable (main.cpp, Shape.cpp) ---
+Circle area = 28.26
+Rectangle area = 20

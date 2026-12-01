@@ -1,0 +1,180 @@
+﻿
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Enter Robot ID: Enter Robot Name: Enter X coordinate: Enter Y coordinate: Robot added successfully!
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Enter Robot ID: Enter Robot Name: Enter X coordinate: Enter Y coordinate: Robot added successfully!
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: 
+Robot ID: 101
+Name: Alpha
+X: 3
+Y: 4
+Distance: 5
+Quadrant: Q1
+----------------------
+
+Robot ID: 102
+Name: Beta
+X: -2
+Y: 5
+Distance: 5.38516
+Quadrant: Q2
+----------------------
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: 
+Nearest Robot:
+
+Robot ID: 101
+Name: Alpha
+X: 3
+Y: 4
+Distance: 5
+Quadrant: Q1
+----------------------
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: 
+Farthest Robot:
+
+Robot ID: 102
+Name: Beta
+X: -2
+Y: 5
+Distance: 5.38516
+Quadrant: Q2
+----------------------
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Enter Quadrant (1-4): Robots in quadrant: 1
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Enter X coordinate: Enter Y coordinate: Robot found!
+
+Robot ID: 101
+Name: Alpha
+X: 3
+Y: 4
+Distance: 5
+Quadrant: Q1
+----------------------
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Enter Robot ID: Enter dx: Enter dy: Robot moved successfully!
+
+Robot ID: 101
+Name: Alpha
+X: 4
+Y: 6
+Distance: 7.2111
+Quadrant: Q1
+----------------------
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Active Robots: 2
+Total Robot Objects Created: 2
+
+===== CAMPUS ROBOT MANAGEMENT SYSTEM =====
+1. Add Robot
+2. Find Nearest Robot
+3. Find Farthest Robot
+4. Count Robots By Quadrant
+5. Search Robot By Coordinates
+6. Move Robot
+7. Display All Robots
+8. Display Robot Count
+9. Exit
+
+Enter your choice: Exiting program...

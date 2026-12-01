@@ -1,0 +1,7 @@
+﻿--- 02_ac1_quick_check.cpp ---
+c = 20, copies = 1
+
+--- 01_vehicle_lighting (CarLights.cpp, Light.cpp, main.cpp) ---
+CarLights status:
+  InteriorDome: ON
+  FrontLED: ON

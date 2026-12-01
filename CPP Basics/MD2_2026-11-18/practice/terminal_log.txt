@@ -1,0 +1,8 @@
+﻿--- 01_book_case_study.cpp ---
+Book: C++ Primer (350 pages)
+[COPY] C++ Primer (350 pages)
+Total books created: 2
+
+--- 02_temperature_cast_practice.cpp ---
+25 C in F = 77
+25 C in K = 298.15

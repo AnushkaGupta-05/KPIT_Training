@@ -1,0 +1,15 @@
+﻿--- 01_friend_function_class.cpp ---
+Friend function reads code = 1234
+Friend class reset code to 0
+Friend function reads code = 0
+
+--- 02_binary_operators.cpp ---
+p1 = (2, 3)
+p2 = (4, 5)
+p3 = (6, 8)
+
+--- 03_unary_operators.cpp ---
+arr[1] = 20
+arr(2) = 48
+Motor RPM = 1500
+Motor RPM = 2200

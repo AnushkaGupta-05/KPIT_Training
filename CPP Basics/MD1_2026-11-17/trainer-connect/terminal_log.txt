@@ -1,0 +1,20 @@
+﻿--- 01_class_enum_constructors.cpp ---
+Default constructor: DefaultCar
+Car: DefaultCar, Speed: 40 km/h, Fuel: Petrol
+Param constructor: KPIT-EV
+Car: KPIT-EV, Speed: 80 km/h, Fuel: Electric
+Destructor: KPIT-EV
+Destructor: DefaultCar
+
+--- 02_new_delete_stack_heap.cpp ---
+Sensor 1 created
+Sensor 2 created
+Sensor 2 destroyed
+Sensor 0 created
+Sensor 0 created
+Sensor 20 destroyed
+Sensor 10 destroyed
+Sensor 1 destroyed
+
+--- 03_multifile_car (Car.cpp, main.cpp) ---
+CityEV speed = 55 km/h

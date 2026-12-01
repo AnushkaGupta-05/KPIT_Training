@@ -1,0 +1,42 @@
+﻿                                     
+-------------------------------------
+       VEHICLE TRIP ANALYSIS         
+-------------------------------------
+
+Trip 1
+Trip ID: 101
+Distance travelled: 100 km
+Waiting time: 10 minutes
+Toll charges: 50
+Fare: 1270
+Fuel cost: 500
+Profit: 720
+
+Trip 2
+Trip ID: 102
+Distance travelled: 50 km
+Waiting time: 0 minutes
+Toll charges: 0
+Fare: 650
+Fuel cost: 250
+Profit: 400
+
+Trip 3 (Default Constructor)
+Invalid trip details.
+Trip ID: 108
+Distance travelled: 50 km
+Waiting time: 0 minutes
+Toll charges: 0
+Fare: 650
+Fuel cost: 250
+Profit: 400
+Trip ID: 0
+Distance travelled: 0 km
+Waiting time: 0 minutes
+Toll charges: 0
+Fare: 0
+Fuel cost: 0
+Profit: 0
+
+Invalid Trip Test
+Input rejected.

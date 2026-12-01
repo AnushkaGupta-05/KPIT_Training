@@ -1,0 +1,5 @@
+﻿--- 01_this_pointer.cpp ---
+Length = 18
+
+--- 02_access_specifiers.cpp ---
+Owner (protected): Anushka, Balance (via public getter): 1500

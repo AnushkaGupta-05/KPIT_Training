@@ -1,0 +1,8 @@
+﻿--- 01_light_case_study.cpp ---
+Brightened: Light(80%)
+Dimmed:     Light(40%)
+Combined:   Light(100%)
+
+--- 02_pair_operators_practice.cpp ---
+Total = 100
+Equals 100? Yes

@@ -1,0 +1,9 @@
+﻿--- 01_ev_fleet_sim (EvUnit.cpp, main.cpp) ---
+Car-1 | SoC=80% | Range=320 km
+Bus-1 | SoC=90% | Range=180 km
+Caught: Negative charge not allowed
+
+--- 02_simple_queue_ds (main.cpp, SimpleQueue.cpp) ---
+Overflow: Queue is FULL
+Dequeued: 100
+Dequeued: 200

@@ -1,0 +1,7 @@
+﻿--- 01_bank_account_marathon.cpp ---
+Amit&Neha: $1200
+Total accounts = 3
+
+--- 02_smart_lamp_marathon.cpp ---
+  Lamp is ON
+  Using power strip: Strip-1

@@ -1,0 +1,10 @@
+﻿--- 01_static_and_overloading.cpp ---
+Active items: 2
+add(2, 3) = 5
+add(2.5, 1.5) = 4
+Hello, Learner!
+Hello, Anushka!
+
+--- 02_copy_ctor_dangling_cast.cpp ---
+Copied value after deleting original = 42
+Average using static_cast = 3.5

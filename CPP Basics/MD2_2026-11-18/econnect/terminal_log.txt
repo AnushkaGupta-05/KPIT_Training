@@ -1,0 +1,8 @@
+﻿--- 01_const_object_method.cpp ---
+s1 speed = 65
+const s2 speed = 100
+
+--- 02_const_pointer_variants.cpp ---
+p1 points to: 20
+p2 value after update: 15
+p3 fixed value: 20

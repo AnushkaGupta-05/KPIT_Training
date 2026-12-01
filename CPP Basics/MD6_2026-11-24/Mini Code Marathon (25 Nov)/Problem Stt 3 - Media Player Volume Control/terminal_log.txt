@@ -1,0 +1,34 @@
+﻿TC01: Default Construction
+Volume: 40% | Muted: no | Output: 40%
+
+TC02: Parameterized Construction
+Volume: 65% | Muted: yes | Output: 0%
+
+TC03: Mute
+Volume: 65% | Muted: yes | Output: 0%
+
+TC04: Adjust While Muted
+Volume: 75% | Muted: yes | Output: 0%
+Volume: 75% | Muted: no | Output: 75%
+
+TC05: Raise Volume
+Volume: 45% | Muted: no | Output: 45%
+
+TC06: Lower Volume
+Volume: 35% | Muted: no | Output: 35%
+
+TC07: Conversion and Display
+Integer Conversion: 65
+Volume: 65% | Muted: yes | Output: 0%
+
+TC08: Upper Boundary
+Volume: 100% | Muted: no | Output: 100%
+Volume: 100% | Muted: no | Output: 100%
+
+TC09: Lower Boundary
+Volume: 0% | Muted: no | Output: 0%
+Volume: 0% | Muted: no | Output: 0%
+
+Independent MediaPlayers
+Player 1: Volume: 35% | Muted: no | Output: 35%
+Player 2: Volume: 80% | Muted: yes | Output: 0%

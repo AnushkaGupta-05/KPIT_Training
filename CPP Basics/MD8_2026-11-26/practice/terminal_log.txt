@@ -1,0 +1,9 @@
+﻿--- 01_simple_stack_ds (IntStack.cpp, main.cpp) ---
+Empty test: Stack is EMPTY
+Full test: Stack is FULL
+Popped: 20
+Popped: 10
+
+--- 02_cast_and_recover (Devices.cpp, main.cpp) ---
+Gateway routing message
+Error: Device is not a Gateway

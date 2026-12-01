@@ -1,0 +1,7 @@
+﻿--- 01_fleet_hierarchy (FleetVehicle.cpp, main.cpp) ---
+EV-01 remaining range = 320 km
+TRK-02 remaining range = 250 km
+
+--- 02_ecu_test_hierarchy (Ecu.cpp, main.cpp) ---
+ECM: PASS
+ABS: FAIL
